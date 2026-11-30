@@ -1,0 +1,8 @@
+{
+  "name": "voice-khata",
+  "version": "0.1.0",
+  "description": "Voice-first Telugu/English ledger for kirana shops. Reusable voice engine starter for India Runs on Voice.",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

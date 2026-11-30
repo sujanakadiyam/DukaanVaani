@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:#fafaf5;color:#1d1d1b}
+main{max-width:480px;margin:0 auto;padding:20px 16px 40px;text-align:center}
+h1{font-size:1.5rem;margin:.2em 0}h1 small{display:block;font-size:.9rem;font-weight:400;color:#666}
+h2{font-size:1rem;text-align:left;display:flex;justify-content:space-between;margin:28px 0 8px}
+.banner{background:#fff3cd;border-radius:8px;padding:10px;font-size:.85rem}
+#mic{width:150px;height:150px;border-radius:50%;border:0;font-size:64px;background:#0a7d4f;color:#fff;box-shadow:0 6px 18px #0a7d4f55;cursor:pointer;margin:18px 0 8px}
+#mic.on{background:#c0392b;animation:p 1s infinite}
+@keyframes p{50%{transform:scale(1.06)}}
+#status{min-height:1.5em;font-size:1.05rem}
+#heard{color:#666;font-style:italic;min-height:1.2em}
+ul{list-style:none;padding:0;margin:0;text-align:left}
+li{display:flex;justify-content:space-between;padding:12px;background:#fff;border-radius:10px;margin-bottom:8px;font-size:1.1rem}
+#empty{color:#888;text-align:left}
+form{display:flex;gap:6px;margin-top:24px}
+input{flex:1;padding:10px;border:1px solid #ccc;border-radius:8px;font-size:1rem}
+form button{padding:10px 14px;border:0;border-radius:8px;background:#222;color:#fff}
+.link{background:none;border:0;color:#999;margin-top:16px;text-decoration:underline;cursor:pointer}
